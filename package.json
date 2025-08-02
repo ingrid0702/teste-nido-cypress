@@ -1,0 +1,30 @@
+{
+	"name": "cypress-nido",
+	"version": "1.0.0",
+	"description": "Automação de testes para Adobe Commerce usando Cypress e Cucumber",
+	"main": "index.js",
+	"scripts": {
+		"cypress:open": "cypress open",
+		"cypress:run": "cypress run",
+		"cypress:run:headed": "cypress run --headed",
+		"cypress:run:chrome": "cypress run --browser chrome",
+		"cypress:run:firefox": "cypress run --browser firefox",
+		"test:smoke": "cypress run --spec 'cypress/e2e/*.feature' --env grepTags='@smoke'",
+		"test:regression": "cypress run --spec 'cypress/e2e/*.feature' --env grepTags='@regression'",
+		"test:checkout": "cypress run --spec 'cypress/e2e/EcommerceShopping.feature'",
+		"cypress:verify": "cypress verify"
+	},
+	"keywords": [],
+	"author": "QA Team",
+	"license": "MIT",
+	"dependencies": {
+		"@badeball/cypress-cucumber-preprocessor": "^20.0.5",
+		"@bahmutov/cypress-esbuild-preprocessor": "^2.2.0",
+		"cypress": "^13.9.0",
+		"typescript": "^5.4.5"
+	},
+	"cypress-cucumber-preprocessor": {
+		"nonGlobalStepDefinitions": true,
+		"stepDefinitions": "cypress/support/steps/**/*.js"
+	}
+}

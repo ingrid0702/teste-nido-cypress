@@ -1,0 +1,17 @@
+export default {
+  inputEmail: '#customer-email',
+  inputFirstname: 'input[name="firstname"]',
+  inputSurname: 'input[name="lastname"]',
+  inputAddres: 'input[name="street[0]"]',
+  inputCity: 'input[name="city"]',
+  selectState: '[name="region_id"]',
+  inputPostcode: 'input[name="postcode"]',
+  selectCountry: 'select[name="country_id"]',
+  inputPhone: 'input[name="telephone"]',
+  buttonSubmitFirstStep: 'button[data-role="opc-continue"]',
+  shippingMethod: '#checkout-shipping-method-load tr:first-child input[type="radio"]',
+  placeOrder: 'button[title="Place Order"]',
+  discountAmount: '.discount .price',
+  totalAmount: '.grand.totals .price',
+  orderNumber: '.order-number',
+};
